@@ -1,0 +1,1 @@
+Extended codec regression checks passed (vectors, AEAD, nesting, macro flows, keys and backups).

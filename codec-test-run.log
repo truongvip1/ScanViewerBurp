@@ -1,0 +1,15 @@
+Compiling 91 source files...
+Built: D:\ExtBurp\ScanViewer\target\active-scan-timeline-viewer.jar
+Note: Some input files use unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+Exception in thread "main" java.lang.IllegalStateException: Decoded field '$.id' is missing or its occurrences changed.
+	at com.scanviewer.DecodedInsertionPath.requireOccurrence(DecodedInsertionPath.java:320)
+	at com.scanviewer.DecodedInsertionPath.json(DecodedInsertionPath.java:276)
+	at com.scanviewer.DecodedInsertionPath.child(DecodedInsertionPath.java:247)
+	at com.scanviewer.DecodedInsertionPath.read(DecodedInsertionPath.java:68)
+	at com.scanviewer.InsertionPlan.validateDecoded(InsertionPlan.java:149)
+	at com.scanviewer.InsertionPlan.validate(InsertionPlan.java:119)
+	at com.scanviewer.ScanSession.setInsertionPlan(ScanSession.java:297)
+	at com.scanviewer.ScanSessionStore.queueSession(ScanSessionStore.java:153)
+	at com.scanviewer.ExtendedCodecRegression.historyWithLockedKeys(ExtendedCodecRegression.java:325)
+	at com.scanviewer.ExtendedCodecRegression.main(ExtendedCodecRegression.java:26)
